@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "189.74.116.8",
+            "address": "45.61.186.3",
             "port": 443,
             "users": [
               {
-                "id": "99604a18-30df-473f-9aad-58ac518f904b",
+                "id": "140d6fc9-2c6d-41bd-a487-182b52c0184f",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "api.mediatropa.cc",
-          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "serverName": "caissuers.microsoft.com",
+          "publicKey": "rA1BaV8FUcTMs25jXCZkUV3DG0-NQEFmvVHdPlUXAHI",
           "fingerprint": "firefox",
-          "shortId": "a8"
+          "shortId": "d898752d58acbfe0"
         }
       }
     },
@@ -129,7 +129,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "13.141.36.43",
+            "address": "83.141.73.90",
             "port": 443,
             "users": [
               {
@@ -146,10 +146,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "6bf329t.nl18.h1clayd.click",
-          "publicKey": "p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM",
+          "serverName": "e293c7t.us6.h1clayd.click",
+          "publicKey": "cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w",
           "fingerprint": "firefox",
-          "shortId": "92aee92130b46fe2"
+          "shortId": "449f801b009f33f4"
         }
       }
     },
