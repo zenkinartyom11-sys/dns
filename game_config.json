@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "15.204.97.195",
-            "port": 23576,
+            "address": "159.89.87.21",
+            "port": 28190,
             "users": [
               {
-                "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+                "id": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "fuck.rkn",
-          "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-          "fingerprint": "chrome",
-          "shortId": "01"
+          "serverName": "aws.amazon.com",
+          "publicKey": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno",
+          "fingerprint": "firefox",
+          "shortId": ""
         }
       }
     },
@@ -129,11 +129,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "186.241.113.196",
-            "port": 24605,
+            "address": "wifi-fi.pinkworld.online",
+            "port": 443,
             "users": [
               {
-                "id": "38a3c008-b730-4b5c-b654-1a5453d24e8e",
+                "id": "43fe01fb-df1d-ea64-958c-790463a4ce3c",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -146,10 +146,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "gateway.icloud.com",
-          "publicKey": "OMw1bo_JwLG61eycCxczLlK4BUViVp4SHcD8eh2Aol4",
-          "fingerprint": "firefox",
-          "shortId": "4ef4b7e137b38248"
+          "serverName": "eh.vk.com",
+          "publicKey": "8MsnbzzhOSrPRzuOZ93WoH9dpTMaMu0g5MC99eaGLTA",
+          "fingerprint": "chrome",
+          "shortId": "f9577fd72143e7db"
         }
       }
     },
