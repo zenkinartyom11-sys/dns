@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "138.124.249.126",
-            "port": 2400,
+            "address": "172.96.164.66",
+            "port": 443,
             "users": [
               {
-                "id": "71fc1517-a797-459d-9b01-ab495dbe17e6",
+                "id": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "p8dw.mediastok.shop",
-          "publicKey": "eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4",
+          "serverName": "usanode.velox-network.org",
+          "publicKey": "3XDozLVIfNqaBb7viWiGxeraYaD7N0ejmmOpjPIV100",
           "fingerprint": "firefox",
-          "shortId": "85a933120af08de3"
+          "shortId": "a1ab5a56bcca12"
         }
       }
     },
@@ -129,11 +129,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "5.34.177.164",
+            "address": "67.209.184.133",
             "port": 443,
             "users": [
               {
-                "id": "ca678d26-5435-4d13-b378-06c4c3b070ff",
+                "id": "96ebc166-565c-474f-9712-7990b55c368a",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -146,10 +146,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "gateway.icloud.com",
-          "publicKey": "cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA",
+          "serverName": "www.bing.com",
+          "publicKey": "Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0",
           "fingerprint": "firefox",
-          "shortId": "b2efed6d157e7bb0"
+          "shortId": "ad09494d431b2b92"
         }
       }
     },
