@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "170.168.43.28",
+            "address": "169.40.42.90",
             "port": 443,
             "users": [
               {
-                "id": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+                "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "betmenvpn.store",
-          "publicKey": "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA",
-          "fingerprint": "chrome",
-          "shortId": "c8ac2d3510a3907b"
+          "serverName": "yahoo.com",
+          "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+          "fingerprint": "ios",
+          "shortId": "c39cc7310a"
         }
       }
     },
@@ -129,11 +129,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "158.101.151.157",
+            "address": "nl2.nfnpx.online",
             "port": 443,
             "users": [
               {
-                "id": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
+                "id": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -146,10 +146,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "www.microsoft.com",
-          "publicKey": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
+          "serverName": "nl2.nfnpx.online",
+          "publicKey": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
           "fingerprint": "firefox",
-          "shortId": "684c7531e599dec0"
+          "shortId": "76fcb5564b425e62"
         }
       }
     },
