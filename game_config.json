@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "169.40.42.90",
+            "address": "153.56.228.152",
             "port": 443,
             "users": [
               {
-                "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
+                "id": "743aa979-b073-4884-a4fb-a67ad7683d25",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "yahoo.com",
-          "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-          "fingerprint": "ios",
-          "shortId": "c39cc7310a"
+          "serverName": "875527t.de-p2.nodegate.club",
+          "publicKey": "NVkfKQribA_P8Q5kWg2-IEf6VP_FpURKxtz_WvSr1X4",
+          "fingerprint": "firefox",
+          "shortId": "21bd66a6eed6fbff"
         }
       }
     },
@@ -129,7 +129,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "nl2.nfnpx.online",
+            "address": "nl3.nfnpx.online",
             "port": 443,
             "users": [
               {
@@ -146,7 +146,7 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "nl2.nfnpx.online",
+          "serverName": "nl3.nfnpx.online",
           "publicKey": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
           "fingerprint": "firefox",
           "shortId": "76fcb5564b425e62"
