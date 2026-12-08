@@ -99,37 +99,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "188.225.84.213",
-            "port": 443,
-            "users": [
-              {
-                "id": "cc3fa73b-9971-4743-8990-d66ab5acf365",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "tcpSettings": {},
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "dzen.ru",
-          "publicKey": "_TBMQhMakJks8TRGzrAkNdDNmw8YLZ2as68a0je_5zM",
-          "fingerprint": "firefox",
-          "shortId": "4e61dc657dc27e0a"
-        }
-      }
-    },
-    {
-      "tag": "amazon",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "fi-sn.shelter-vpn.site",
+            "address": "131.123.13.211",
             "port": 443,
             "users": [
               {
@@ -150,6 +120,36 @@
           "publicKey": "g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk",
           "fingerprint": "firefox",
           "shortId": "fd68f2d46eb72c06"
+        }
+      }
+    },
+    {
+      "tag": "amazon",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "storage-finland.peregrine-sub.net",
+            "port": 25353,
+            "users": [
+              {
+                "id": "53a44f0c-a480-4042-802c-92e796ed77c9",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "storage-finland.peregrine-sub.net",
+          "publicKey": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
+          "fingerprint": "firefox",
+          "shortId": "664b92f5168dd1b4"
         }
       }
     },
