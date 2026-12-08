@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "153.56.228.152",
+            "address": "188.225.84.213",
             "port": 443,
             "users": [
               {
-                "id": "743aa979-b073-4884-a4fb-a67ad7683d25",
+                "id": "cc3fa73b-9971-4743-8990-d66ab5acf365",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "875527t.de-p2.nodegate.club",
-          "publicKey": "NVkfKQribA_P8Q5kWg2-IEf6VP_FpURKxtz_WvSr1X4",
+          "serverName": "dzen.ru",
+          "publicKey": "_TBMQhMakJks8TRGzrAkNdDNmw8YLZ2as68a0je_5zM",
           "fingerprint": "firefox",
-          "shortId": "21bd66a6eed6fbff"
+          "shortId": "4e61dc657dc27e0a"
         }
       }
     },
@@ -129,11 +129,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "178.104.236.189",
-            "port": 8455,
+            "address": "fi-sn.shelter-vpn.site",
+            "port": 443,
             "users": [
               {
-                "id": "fa6709ba-adf4-4303-a5b0-a6004fe5a584",
+                "id": "d5b9b669-40f8-4cbb-9920-073e63301391",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -146,10 +146,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "sberbank.ru",
-          "publicKey": "Z4c6jB-9KBN0U1mcLgP_bg5PuAG_wHF7Mw8dnZScSxA",
+          "serverName": "fi-sn.shelter-vpn.site",
+          "publicKey": "g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk",
           "fingerprint": "firefox",
-          "shortId": "802d309a6102f126"
+          "shortId": "fd68f2d46eb72c06"
         }
       }
     },
