@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "5.222.1.72",
-            "port": 443,
+            "address": "188.225.33.242",
+            "port": 9443,
             "users": [
               {
-                "id": "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b",
+                "id": "06285b43-b428-4512-9e49-715154406d4a",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "app66.killershop.shop",
-          "publicKey": "JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8",
+          "serverName": "smotrim.ru",
+          "publicKey": "hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc",
           "fingerprint": "firefox",
-          "shortId": "1b2a3f"
+          "shortId": "a72e90b4"
         }
       }
     },
