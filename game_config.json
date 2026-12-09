@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "131.123.13.211",
+            "address": "5.222.1.72",
             "port": 443,
             "users": [
               {
-                "id": "d5b9b669-40f8-4cbb-9920-073e63301391",
+                "id": "1b7f90cf-1fb9-4457-892a-a4c4eef01a9b",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "fi-sn.shelter-vpn.site",
-          "publicKey": "g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk",
+          "serverName": "app66.killershop.shop",
+          "publicKey": "JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8",
           "fingerprint": "firefox",
-          "shortId": "fd68f2d46eb72c06"
+          "shortId": "1b2a3f"
         }
       }
     },
@@ -129,11 +129,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "storage-finland.peregrine-sub.net",
-            "port": 25353,
+            "address": "13.141.36.63",
+            "port": 443,
             "users": [
               {
-                "id": "53a44f0c-a480-4042-802c-92e796ed77c9",
+                "id": "4201786b-d99b-4147-a5f0-20d47acddb81",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -146,10 +146,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "storage-finland.peregrine-sub.net",
-          "publicKey": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
+          "serverName": "4935e4t.de25.h1clayd.click",
+          "publicKey": "MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw",
           "fingerprint": "firefox",
-          "shortId": "664b92f5168dd1b4"
+          "shortId": "6976d670818644cc"
         }
       }
     },
