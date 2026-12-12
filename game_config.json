@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "198.247.127.131",
+            "address": "176.108.254.241",
             "port": 443,
             "users": [
               {
-                "id": "59548d2d-5d7c-4328-aa81-0d5614da0c1b",
+                "id": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "addons.mozilla.org",
-          "publicKey": "vmHHRwA9ER6c8dfgtL-gh2HBMCvjySy1xLimqYpLiCI",
-          "fingerprint": "firefox",
-          "shortId": ""
+          "serverName": "fin3.nfnpx.online",
+          "publicKey": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
+          "fingerprint": "edge",
+          "shortId": "c47eebaddf019503"
         }
       }
     },
@@ -129,11 +129,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "154.40.137.87",
-            "port": 443,
+            "address": "193.233.199.233",
+            "port": 8443,
             "users": [
               {
-                "id": "48b0e993-c3a4-4f7e-a771-36c64095fb0e",
+                "id": "aefad5ba-0f2f-4ff9-bbb6-33c3c954efce",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -146,10 +146,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "www.apple.com",
-          "publicKey": "6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng",
+          "serverName": "gateway.icloud.com",
+          "publicKey": "G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M",
           "fingerprint": "firefox",
-          "shortId": "93923204863bd5bd"
+          "shortId": "5f72ca3cb6ccd3f7"
         }
       }
     },
