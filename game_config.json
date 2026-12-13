@@ -99,11 +99,41 @@
       "settings": {
         "vnext": [
           {
-            "address": "2.24.124.64",
+            "address": "161.97.160.224",
             "port": 443,
             "users": [
               {
-                "id": "719b9354-45e2-4718-8709-d965b64554db",
+                "id": "b81b4d1b-7f20-48f1-82dc-d24bef898cab",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "passport.yandex.ru",
+          "publicKey": "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0",
+          "fingerprint": "firefox",
+          "shortId": "e6"
+        }
+      }
+    },
+    {
+      "tag": "amazon",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "82.118.16.187",
+            "port": 443,
+            "users": [
+              {
+                "id": "dc2259c4-388e-4285-ba18-df619b6672b6",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -117,39 +147,9 @@
         "security": "reality",
         "realitySettings": {
           "serverName": "www.cloudflare.com",
-          "publicKey": "zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls",
-          "fingerprint": "firefox",
-          "shortId": "9f1fc5a631ef3126"
-        }
-      }
-    },
-    {
-      "tag": "amazon",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "67.220.73.204",
-            "port": 16016,
-            "users": [
-              {
-                "id": "814bd064-544d-4255-a070-5705c03f6da9",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "tcpSettings": {},
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "www.apple.com",
-          "publicKey": "k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0",
-          "fingerprint": "random",
-          "shortId": "48050fab"
+          "publicKey": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
+          "fingerprint": "chrome",
+          "shortId": "cd6065902eea7a02"
         }
       }
     },
