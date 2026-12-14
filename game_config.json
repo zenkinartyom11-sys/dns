@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "50.7.176.65",
+            "address": "109.66.98.59",
             "port": 443,
             "users": [
               {
-                "id": "b341c4f6-d1e1-498c-a814-92d739c80bd2",
+                "id": "90b92c89-a06d-4e83-8ea9-75f95bdb3824",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "smart2.khinikadze.com",
-          "publicKey": "lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8",
-          "fingerprint": "qq",
-          "shortId": ""
+          "serverName": "e9cc2et.se-p1.hopnode.icu",
+          "publicKey": "I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc",
+          "fingerprint": "firefox",
+          "shortId": "174f04d72624a174"
         }
       }
     },
