@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "161.97.160.224",
+            "address": "50.7.176.65",
             "port": 443,
             "users": [
               {
-                "id": "b81b4d1b-7f20-48f1-82dc-d24bef898cab",
+                "id": "b341c4f6-d1e1-498c-a814-92d739c80bd2",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "passport.yandex.ru",
-          "publicKey": "33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0",
-          "fingerprint": "firefox",
-          "shortId": "e6"
+          "serverName": "smart2.khinikadze.com",
+          "publicKey": "lIZbI6KG18rkVDyMhLo7e6KvmffxR6fvFNzzC-O9vT8",
+          "fingerprint": "qq",
+          "shortId": ""
         }
       }
     },
@@ -129,11 +129,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "82.118.16.187",
-            "port": 443,
+            "address": "66.132.239.9",
+            "port": 1443,
             "users": [
               {
-                "id": "dc2259c4-388e-4285-ba18-df619b6672b6",
+                "id": "003be168-dcbe-4039-84c3-4af09cf9935e",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -146,10 +146,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "www.cloudflare.com",
-          "publicKey": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
-          "fingerprint": "chrome",
-          "shortId": "cd6065902eea7a02"
+          "serverName": "v1-dy.ixigua.com",
+          "publicKey": "VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4",
+          "fingerprint": "firefox",
+          "shortId": "c0056ef5"
         }
       }
     },
