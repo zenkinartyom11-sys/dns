@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "109.66.98.59",
-            "port": 443,
+            "address": "51.158.206.26",
+            "port": 23576,
             "users": [
               {
-                "id": "90b92c89-a06d-4e83-8ea9-75f95bdb3824",
+                "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "e9cc2et.se-p1.hopnode.icu",
-          "publicKey": "I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc",
+          "serverName": "fuck.rkn",
+          "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
           "fingerprint": "firefox",
-          "shortId": "174f04d72624a174"
+          "shortId": "01"
         }
       }
     },
@@ -129,11 +129,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "66.132.239.9",
-            "port": 1443,
+            "address": "82.24.145.162",
+            "port": 443,
             "users": [
               {
-                "id": "003be168-dcbe-4039-84c3-4af09cf9935e",
+                "id": "737c406f-15f4-452d-9929-76aabe2ff69c",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -146,10 +146,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "v1-dy.ixigua.com",
-          "publicKey": "VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4",
+          "serverName": "3f5607t.nl20.safetunn.shop",
+          "publicKey": "OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk",
           "fingerprint": "firefox",
-          "shortId": "c0056ef5"
+          "shortId": "9efb5271d6c5a1c1"
         }
       }
     },
