@@ -129,11 +129,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "195.63.161.161",
+            "address": "216.203.21.116",
             "port": 443,
             "users": [
               {
-                "id": "7f10c09e-0f88-441e-8809-09575d60868b",
+                "id": "974a70ac-360a-40c6-b785-f9c6481b6a3a",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -146,10 +146,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "www.blokker.nl",
-          "publicKey": "tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4",
+          "serverName": "stats.vk-portal.net",
+          "publicKey": "QaEaprWFwx75gnmsjbDylPx7RuyqLwJPhUIgxYy5_mQ",
           "fingerprint": "firefox",
-          "shortId": "99b8d353e73e0b27"
+          "shortId": "2b2e1c9e8b2ba18c"
         }
       }
     },
