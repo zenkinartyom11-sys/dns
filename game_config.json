@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "5.252.26.141",
+            "address": "c739cet.pl6.hopnode.icu",
             "port": 443,
             "users": [
               {
-                "id": "12755d63-ea77-4c60-ad26-0d83ae7a2fed",
+                "id": "55bd4521-3f45-4749-9855-6f37d0140984",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "wargaming.net",
-          "publicKey": "HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU",
-          "fingerprint": "firefox",
-          "shortId": "47627d90f0ae48eb"
+          "serverName": "c739cet.pl6.hopnode.icu",
+          "publicKey": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI",
+          "fingerprint": "chrome",
+          "shortId": "4fe1be6dc5eb3a59"
         }
       }
     },
@@ -129,11 +129,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "5.161.18.186",
-            "port": 443,
+            "address": "144.31.63.56",
+            "port": 8444,
             "users": [
               {
-                "id": "3c86ce8d-764e-4268-8271-2b6315919a4c",
+                "id": "5e310fae-5cf6-4643-b6a2-953717cd35e8",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -146,10 +146,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "www.ya.ru",
-          "publicKey": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
-          "fingerprint": "firefox",
-          "shortId": "82ac653a007b1ae8"
+          "serverName": "anima.ragnarok-it.ru",
+          "publicKey": "aV7fW5RmH-i6HzOiqnFlMwV_ZgfuutMpeWWfEaJBsTM",
+          "fingerprint": "edge",
+          "shortId": "565fe1"
         }
       }
     },
