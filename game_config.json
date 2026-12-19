@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "68.67.199.106",
-            "port": 52014,
+            "address": "189.74.117.36",
+            "port": 443,
             "users": [
               {
-                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+                "id": "61693a52-93c4-4e34-ab1f-d75094f5e36a",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "cloudflare.com",
-          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "fingerprint": "chrome",
-          "shortId": "d4b7e8c1a9f2b3e5"
+          "serverName": "apiv2.navorel.my",
+          "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "fingerprint": "firefox",
+          "shortId": "a8"
         }
       }
     },
@@ -129,11 +129,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.43.206.61",
-            "port": 52014,
+            "address": "5.161.29.23",
+            "port": 443,
             "users": [
               {
-                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+                "id": "cdb5ab76-8610-45d9-b22d-dbb351e2b135",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -146,10 +146,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "cloudflare.com",
-          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "fingerprint": "chrome",
-          "shortId": "d4b7e8c1a9f2b3e5"
+          "serverName": "www.python.org",
+          "publicKey": "IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk",
+          "fingerprint": "firefox",
+          "shortId": "f79125b987dc2e81"
         }
       }
     },
