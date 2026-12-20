@@ -99,37 +99,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "33999at.de22.hopnode.icu",
-            "port": 443,
-            "users": [
-              {
-                "id": "55bd4521-3f45-4749-9855-6f37d0140984",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "tcpSettings": {},
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "33999at.de22.hopnode.icu",
-          "publicKey": "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q",
-          "fingerprint": "firefox",
-          "shortId": "217d9020b82aa769"
-        }
-      }
-    },
-    {
-      "tag": "amazon",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.43.206.16",
+            "address": "45.43.206.34",
             "port": 52014,
             "users": [
               {
@@ -150,6 +120,36 @@
           "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "fingerprint": "chrome",
           "shortId": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "tag": "amazon",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "5.161.18.186",
+            "port": 443,
+            "users": [
+              {
+                "id": "3c86ce8d-764e-4268-8271-2b6315919a4c",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "tcpSettings": {},
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.ya.ru",
+          "publicKey": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
+          "fingerprint": "firefox",
+          "shortId": "82ac653a007b1ae8"
         }
       }
     },
