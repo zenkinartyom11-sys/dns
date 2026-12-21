@@ -1,8 +1,8 @@
-# GAME CHECK 2026-12-21 10:54 UTC
+# GAME CHECK 2026-12-21 21:10 UTC
 Серверов в конфиге: 2; мёртвых (по проверке с GitHub): 0
 Режим: замена ВСЕХ серверов свежими при каждом прогоне
-proxy: заменён -> 84.75.64.108:443 sni=bcd707t.es21.hopnode.icu (тип ('reality', 'tcp', 'xtls-rprx-vision') сохранён, источник: чёрный)
-amazon: заменён -> 68.67.199.205:52014 sni=cloudflare.com (тип ('reality', 'tcp', 'xtls-rprx-vision') сохранён, источник: чёрный)
+proxy: заменён -> 187.55.163.227:443 sni=northfield-photo.shop (тип ('reality', 'tcp', 'xtls-rprx-vision') сохранён, источник: чёрный)
+amazon: НЕ заменён — кандидаты типа ('reality', 'tcp', 'xtls-rprx-vision') все мертвы
 URL подписки для Happ: https://raw.githubusercontent.com/zenkinartyom11-sys/dns/main/game_config.json
 Deeplink (Android, открыть тапом в браузере, НЕ вставлять в поле URL): happ://add/aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL3plbmtpbmFydHlvbTExLXN5cy9kbnMvbWFpbi9nYW1lX2NvbmZpZy5qc29u
-Время: 56 сек
+Время: 67 сек
