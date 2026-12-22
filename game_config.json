@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "68.67.199.43",
-            "port": 52014,
+            "address": "5.161.18.186",
+            "port": 443,
             "users": [
               {
-                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+                "id": "3c86ce8d-764e-4268-8271-2b6315919a4c",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "cloudflare.com",
-          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "fingerprint": "chrome",
-          "shortId": "d4b7e8c1a9f2b3e5"
+          "serverName": "www.ya.ru",
+          "publicKey": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
+          "fingerprint": "firefox",
+          "shortId": "82ac653a007b1ae8"
         }
       }
     },
@@ -129,7 +129,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.43.206.124",
+            "address": "68.67.199.124",
             "port": 52014,
             "users": [
               {
