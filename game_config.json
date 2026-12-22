@@ -99,11 +99,11 @@
       "settings": {
         "vnext": [
           {
-            "address": "187.55.163.227",
-            "port": 443,
+            "address": "68.67.199.43",
+            "port": 52014,
             "users": [
               {
-                "id": "e819b866-a00e-4880-9186-8051e5c0030d",
+                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
                 "encryption": "none",
                 "flow": "xtls-rprx-vision"
               }
@@ -116,10 +116,10 @@
         "tcpSettings": {},
         "security": "reality",
         "realitySettings": {
-          "serverName": "northfield-photo.shop",
-          "publicKey": "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0",
-          "fingerprint": "firefox",
-          "shortId": "2d68a3ea032368b8"
+          "serverName": "cloudflare.com",
+          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "fingerprint": "chrome",
+          "shortId": "d4b7e8c1a9f2b3e5"
         }
       }
     },
@@ -129,7 +129,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "68.67.199.205",
+            "address": "45.43.206.124",
             "port": 52014,
             "users": [
               {
